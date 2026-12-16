@@ -1,0 +1,1579 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLOW HAUS — 首頁推薦與探索</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4f5096d6931cf0d5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D98A6C',
+        'success': '#1E7A58',
+        'warning': '#B86B11',
+        'light-primary': '#983224',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A39',
+        'light-on-primary-container': '#FFEDEA',
+        'light-secondary': '#874F46',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDB5A8',
+        'light-on-secondary-container': '#79443B',
+        'light-tertiary': '#005F5E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007A79',
+        'light-on-tertiary-container': '#ABFFFD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#241917',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EAD5D2',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EE',
+        'light-surface-container': '#FFE9E5',
+        'light-surface-container-high': '#F9E4E0',
+        'light-surface-container-highest': '#F3DEDA',
+        'light-on-surface': '#241917',
+        'light-surface-variant': '#FBDCD6',
+        'light-on-surface-variant': '#57423E',
+        'light-outline': '#8A716D',
+        'light-outline-variant': '#DEC0BB',
+        'light-inverse-surface': '#3A2D2B',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4A7',
+        'dark-primary': '#FFB4A7',
+        'dark-on-primary': '#640C04',
+        'dark-primary-container': '#B84A39',
+        'dark-on-primary-container': '#FFEDEA',
+        'dark-secondary': '#FDB5A8',
+        'dark-on-secondary': '#50231B',
+        'dark-secondary-container': '#6E3B32',
+        'dark-on-secondary-container': '#EDA79B',
+        'dark-tertiary': '#7AD5D4',
+        'dark-on-tertiary': '#003736',
+        'dark-tertiary-container': '#007A79',
+        'dark-on-tertiary-container': '#ABFFFD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1B110F',
+        'dark-on-background': '#F3DEDA',
+        'dark-surface': '#1B110F',
+        'dark-surface-dim': '#1B110F',
+        'dark-surface-bright': '#433634',
+        'dark-surface-container-lowest': '#150C0A',
+        'dark-surface-container-low': '#241917',
+        'dark-surface-container': '#281D1B',
+        'dark-surface-container-high': '#332725',
+        'dark-surface-container-highest': '#3F3230',
+        'dark-on-surface': '#F3DEDA',
+        'dark-surface-variant': '#57423E',
+        'dark-on-surface-variant': '#DEC0BB',
+        'dark-outline': '#A58B86',
+        'dark-outline-variant': '#57423E',
+        'dark-inverse-surface': '#F3DEDA',
+        'dark-inverse-on-surface': '#3A2D2B',
+        'dark-inverse-primary': '#A43B2C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Playfair:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: "DM Sans", "Noto Sans TC", sans-serif;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col pb-24">
+
+    <!-- Sticky Top App Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin pt-3 pb-3 flex flex-col gap-3">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-baseline shrink-0">
+          <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface tracking-tight whitespace-nowrap">GLOW HAUS</span>
+        </div>
+
+        <div class="flex items-center gap-1.5 shrink-0">
+          <!-- Nearest Store Chip -->
+          <a href="#store-map-section" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-1 px-2 py-1.5 rounded-full bg-light-surface-container-low text-light-tertiary border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md shrink-0" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums whitespace-nowrap">忠孝店 350m</span>
+          </a>
+
+          <!-- Favorites Drawer Button -->
+          <button id="fav-drawer-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="我的收藏" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+            <span id="fav-count" data-design-text-token="label-sm" class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-sm flex items-center justify-center tabular-nums">1</span>
+          </button>
+
+          <!-- Shopping Bag Button -->
+          <button id="bag-drawer-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="購物袋" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span id="bag-count" data-design-text-token="label-sm" class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">2</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Searchbar -->
+      <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault();" class="flex items-center gap-2 px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant focus-within:border-light-primary">
+        <span class="material-symbols-outlined text-light-outline text-title-md" aria-hidden="true">search</span>
+        <input id="search-input-01" type="search" aria-label="搜尋韓國美妝或門市" placeholder="搜尋氣墊、積雪草精華、或附近門市..." class="flex-1 bg-transparent border-0 p-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0">
+        <button id="search-clear-btn" type="button" aria-label="清除搜尋" class="hidden text-light-outline hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </form>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-4 flex flex-col gap-section">
+
+      <!-- Live Search Results (Hidden until user searches) -->
+      <section id="search-results-section" aria-label="搜尋結果" class="hidden flex flex-col gap-3">
+        <div class="flex items-baseline justify-between">
+          <h2 id="search-results-title" data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">搜尋結果</h2>
+          <button id="search-reset-link" type="button" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">返回首頁</button>
+        </div>
+        <div id="search-results-list" class="flex flex-col gap-2.5"></div>
+      </section>
+
+      <!-- Category Filter Strip (各自分類版面) -->
+      <section id="category-strip-section" aria-label="美妝分類篩選" class="flex flex-col gap-2">
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-category="all" aria-pressed="true" type="button" class="category-chip shrink-0 inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">全部精選</span>
+          </button>
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-category="base" aria-pressed="false" type="button" class="category-chip shrink-0 inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">底妝氣墊</span>
+          </button>
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-category="skincare" aria-pressed="false" type="button" class="category-chip shrink-0 inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">保養修護</span>
+          </button>
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-category="lip" aria-pressed="false" type="button" class="category-chip shrink-0 inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">水光唇彩</span>
+          </button>
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-category="cheek" aria-pressed="false" type="button" class="category-chip shrink-0 inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">眼妝頰彩</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Curated Spotlight (主打推薦與產品介紹) -->
+      <section id="spotlight-section" aria-labelledby="spotlight-heading" class="flex flex-col gap-3">
+        <div class="flex items-baseline justify-between">
+          <h1 id="spotlight-heading" data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">本週編輯推薦</h1>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">SEOUL PICK</span>
+        </div>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPyyd1QXBNXXwW39geo85YNnsntTP5EKc2rlsR1v18peZkJN3PheLUHeCW0NYeND0dCtYPz9nQGZprBD2PqDPHDhFr_aIqs_2sQqX6jVD6uk7kAMY3ba9_3Pyl-1Gh9uFEJL1-VUNirCBgOcrLU77padUcnS0vWB55Z3Jd-c2BBEw_lrXISC23kzdocmhv-Id0tnRgKQTx-ftVMRaOrtqIhBOnu-GsUaBT92mMDnOEQkws5t3aTg" alt="AMUSE 絲絨水光氣墊粉餅" class="w-full h-full object-cover" data-stitch-original-src="27ea0e1346ae4ec4===../../images/hero_cushion.jpg">
+            <span data-design-text-token="label-md" class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-surface-container-lowest text-light-tertiary border border-light-outline-variant font-label text-label-md">忠孝店現貨試色</span>
+          </div>
+          <div class="p-4 flex flex-col gap-3">
+            <header class="flex items-start justify-between gap-2">
+              <div class="flex flex-col gap-0.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">AMUSE · 底妝氣墊</span>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">絲絨水光氣墊粉餅 SPF50+</h2>
+              </div>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums shrink-0">NT$890</span>
+            </header>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              添加 70% 白樺樹保濕精華，一拍呈現韓系清透微霧水光肌，持妝 12 小時不暗沉。
+            </p>
+
+            <footer class="flex items-center gap-2 pt-1">
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToBag(&#39;cushion&#39;)" class="flex-1 inline-flex items-center justify-center px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">加入購物袋</span>
+              </button>
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" data-fav-id="cushion" aria-label="收藏絲絨水光氣墊粉餅" onclick="toggleFav(this, &#39;cushion&#39;)" class="fav-btn inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+      </section>
+
+      <!-- Recommended Products Grid (推薦的產品與產品介紹) -->
+      <section id="recommended-section" aria-labelledby="recommended-heading" class="flex flex-col gap-3">
+        <div class="flex items-baseline justify-between">
+          <h2 id="recommended-heading" data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">為妳推薦</h2>
+          <button type="button" onclick="switchBottomNav(&#39;ranking&#39;)" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">查看全部</button>
+        </div>
+
+        <div id="recommended-grid" class="grid grid-cols-2 gap-3 items-stretch">
+          <!-- Product 1: Lip -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-cat="lip" class="product-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-light-surface-container-low w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCh15lgEjWGzyIhz7BcF8w9gRWV4HdDtjBlSzSBIX5awTkJBYeJi4dOolQIuHfA3eiD8OzXbSs4Q-Dv0EnR1TsE88YxVcq2F3x0w8tU_SQmzbQ16SYJYtRcjtijHR4SJYT9_KkRccA5YPv0yBQIcFMMhZJAvoH_DJJINOcgmrl7dni6hD1CvnKwPvudzkTTK92tpHvhOZG4HgS09bSVVKE71853D1xVfJ9-6eS_-QStJmlp0yi7csMw" alt="ROM&amp;ND 水光果汁唇釉" onclick="openProductModal(&#39;lip&#39;)" class="w-full h-full object-cover cursor-pointer" data-stitch-original-src="bcac353de99411ed===../../images/prod_lip_tint.jpg">
+              <button type="button" data-fav-id="lip" aria-label="收藏商品" onclick="toggleFav(this, &#39;lip&#39;)" class="fav-btn absolute top-2 right-2 w-7 h-7 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div onclick="openProductModal(&#39;lip&#39;)" class="p-3 flex-1 flex flex-col justify-between gap-2 cursor-pointer">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">ROM&amp;ND</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">水光果汁唇釉 #25</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">清透玻璃光澤不顯唇紋</p>
+              </div>
+              <div class="pt-1 flex items-center justify-between">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">NT$390</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary">門市有貨</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2: Skincare -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-cat="skincare" class="product-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-light-surface-container-low w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDoJaXP0J0VFO-IQ5yofA_PUZjAh7WvrKt4VhoNZM5vcSkq-W2r3BIClaZjEVMfn08UnqLBdaaQ5AwOzuMAH7aFXyqN6AAhtaxgCvveoJkr5m7rChP_zGeib693dH6aDaWHq4uXlTa7POy7-atos9CWMEG4ovKy4L9cCu2n5t3qcU45uFYMkHqJmrBPGAVn3LNBhfdCZg9MC3zv2hLfS0agId5SQDBVZHKfdokmDlRANCDhQ7A" alt="SKIN1004 積雪草舒緩修護精華" onclick="openProductModal(&#39;serum&#39;)" class="w-full h-full object-cover cursor-pointer" data-stitch-original-src="0d5faa8afb709c49===../../images/prod_serum.jpg">
+              <button type="button" data-fav-id="serum" aria-label="收藏商品" onclick="toggleFav(this, &#39;serum&#39;)" class="fav-btn absolute top-2 right-2 w-7 h-7 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div onclick="openProductModal(&#39;serum&#39;)" class="p-3 flex-1 flex flex-col justify-between gap-2 cursor-pointer">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">SKIN1004</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">積雪草舒緩精華</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">純淨積雪草舒緩穩膚</p>
+              </div>
+              <div class="pt-1 flex items-center justify-between">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">NT$620</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary">門市有貨</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3: Cheek -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-cat="cheek" class="product-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-light-surface-container-low w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDddEQexT3mMeY_xAGe6YQjFIm4gzyDv-gZBMfJd_pExiHmhZmP0VipVgapnY_rZ_WhAmlHpNBn-vwD3kY0u5RQE6VibTFCi7xtcOuEOI5NMZJOaOMdl8XwHWlRXttyGkVay8VcnybCgc8nD1cA2AHhneLFiFlgMNjY9KYcUTl7j3adGDj1TC1huCH3EfnGEQY3go1hj6H6hLahJZjl5pCaNKJ7T__eYFGpDXHoyXNRVftcSv4" alt="fwee 布丁膏雙效腮紅" onclick="openProductModal(&#39;blush&#39;)" class="w-full h-full object-cover cursor-pointer" data-stitch-original-src="133bb52f6184f284===../../images/prod_blush.jpg">
+              <button type="button" data-fav-id="blush" aria-label="收藏商品" onclick="toggleFav(this, &#39;blush&#39;)" class="fav-btn absolute top-2 right-2 w-7 h-7 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div onclick="openProductModal(&#39;blush&#39;)" class="p-3 flex-1 flex flex-col justify-between gap-2 cursor-pointer">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">fwee</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">布丁膏唇頰兩用霜</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">軟糯柔焦自然好氣色</p>
+              </div>
+              <div class="pt-1 flex items-center justify-between">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">NT$480</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary">門市有貨</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4: Skincare -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-cat="skincare" class="product-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <div class="relative aspect-square bg-light-surface-container-low w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKV9S1VpiBuWt-o4vsWP7shSbbgIF3eUccIvEkmoD_oWiV_02gXhfM4JLbEV_1flUaX3I9bq0-AHEsATO7_w8zucaQReenR_E-NV2hqoc-AkZ1BrV0hWe5ypsmVysDYKsrGjjVF_nlCL-sZt2PlIqXP1GFZv4q9VoGmJP1IA1c4IhnEKh0TceuioFLbmSA7g4GGsxgOUgygbIWNHZYn93dh9SRGT66QVZHvP6Jt3wEqJMpkgI" alt="AESTURA 每日保濕屏障修護霜" onclick="openProductModal(&#39;cream&#39;)" class="w-full h-full object-cover cursor-pointer" data-stitch-original-src="942b3795fca62e88===../../images/prod_cream.jpg">
+              <button type="button" data-fav-id="cream" aria-label="收藏商品" onclick="toggleFav(this, &#39;cream&#39;)" class="fav-btn absolute top-2 right-2 w-7 h-7 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div onclick="openProductModal(&#39;cream&#39;)" class="p-3 flex-1 flex flex-col justify-between gap-2 cursor-pointer">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">AESTURA</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">B5 屏障修護霜</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">神經醯胺長效鎖水</p>
+              </div>
+              <div class="pt-1 flex items-center justify-between">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">NT$780</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary">門市有貨</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Popular Rankings (熱門排行榜) -->
+      <section id="ranking-section" aria-labelledby="ranking-heading" class="flex flex-col gap-3">
+        <div class="flex items-baseline justify-between">
+          <h2 id="ranking-heading" data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">熱門排行榜</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">每小時更新</span>
+        </div>
+
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-3">
+          <div role="tablist" aria-label="排行榜分類" class="grid grid-cols-3 gap-1 p-1 rounded bg-light-surface-container-low border border-light-outline-variant">
+            <button role="tab" id="tab-all" aria-selected="true" aria-controls="panel-all" tabindex="0" onclick="switchRankTab(&#39;all&#39;)" class="rank-tab py-2 px-2 rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">綜合熱銷</span>
+            </button>
+            <button role="tab" id="tab-skincare" aria-selected="false" aria-controls="panel-skincare" tabindex="-1" onclick="switchRankTab(&#39;skincare&#39;)" class="rank-tab py-2 px-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">保養修護</span>
+            </button>
+            <button role="tab" id="tab-makeup" aria-selected="false" aria-controls="panel-makeup" tabindex="-1" onclick="switchRankTab(&#39;makeup&#39;)" class="rank-tab py-2 px-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">人氣彩妝</span>
+            </button>
+          </div>
+
+          <!-- Panel: All -->
+          <div role="tabpanel" id="panel-all" aria-labelledby="tab-all" class="rank-panel flex flex-col gap-2.5">
+            <button type="button" onclick="openProductModal(&#39;serum&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 flex items-center gap-3 hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="w-7 h-7 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-lg tabular-nums shrink-0">1</span>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDoJaXP0J0VFO-IQ5yofA_PUZjAh7WvrKt4VhoNZM5vcSkq-W2r3BIClaZjEVMfn08UnqLBdaaQ5AwOzuMAH7aFXyqN6AAhtaxgCvveoJkr5m7rChP_zGeib693dH6aDaWHq4uXlTa7POy7-atos9CWMEG4ovKy4L9cCu2n5t3qcU45uFYMkHqJmrBPGAVn3LNBhfdCZg9MC3zv2hLfS0agId5SQDBVZHKfdokmDlRANCDhQ7A" alt="SKIN1004 積雪草舒緩精華" class="w-12 h-12 rounded object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="0d5faa8afb709c49===../../images/prod_serum.jpg">
+              <div class="flex-1 min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">積雪草舒緩修護精華</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">SKIN1004 · 4.9 ★ (1,240)</p>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums shrink-0">NT$620</span>
+            </button>
+
+            <button type="button" onclick="openProductModal(&#39;lip&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 flex items-center gap-3 hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="w-7 h-7 rounded-sm bg-light-surface-container text-light-on-surface flex items-center justify-center font-label text-label-lg tabular-nums shrink-0">2</span>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCh15lgEjWGzyIhz7BcF8w9gRWV4HdDtjBlSzSBIX5awTkJBYeJi4dOolQIuHfA3eiD8OzXbSs4Q-Dv0EnR1TsE88YxVcq2F3x0w8tU_SQmzbQ16SYJYtRcjtijHR4SJYT9_KkRccA5YPv0yBQIcFMMhZJAvoH_DJJINOcgmrl7dni6hD1CvnKwPvudzkTTK92tpHvhOZG4HgS09bSVVKE71853D1xVfJ9-6eS_-QStJmlp0yi7csMw" alt="ROM&amp;ND 水光果汁唇釉" class="w-12 h-12 rounded object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="bcac353de99411ed===../../images/prod_lip_tint.jpg">
+              <div class="flex-1 min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">水光果汁唇釉 #25</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ROM&amp;ND · 4.8 ★ (980)</p>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums shrink-0">NT$390</span>
+            </button>
+
+            <button type="button" onclick="openProductModal(&#39;cushion&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 flex items-center gap-3 hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="w-7 h-7 rounded-sm bg-light-surface-container text-light-on-surface flex items-center justify-center font-label text-label-lg tabular-nums shrink-0">3</span>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPyyd1QXBNXXwW39geo85YNnsntTP5EKc2rlsR1v18peZkJN3PheLUHeCW0NYeND0dCtYPz9nQGZprBD2PqDPHDhFr_aIqs_2sQqX6jVD6uk7kAMY3ba9_3Pyl-1Gh9uFEJL1-VUNirCBgOcrLU77padUcnS0vWB55Z3Jd-c2BBEw_lrXISC23kzdocmhv-Id0tnRgKQTx-ftVMRaOrtqIhBOnu-GsUaBT92mMDnOEQkws5t3aTg" alt="AMUSE 絲絨水光氣墊粉餅" class="w-12 h-12 rounded object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="27ea0e1346ae4ec4===../../images/hero_cushion.jpg">
+              <div class="flex-1 min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">絲絨水光氣墊粉餅</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">AMUSE · 4.8 ★ (765)</p>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums shrink-0">NT$890</span>
+            </button>
+          </div>
+
+          <!-- Panel: Skincare -->
+          <div role="tabpanel" id="panel-skincare" aria-labelledby="tab-skincare" class="rank-panel hidden flex flex-col gap-2.5">
+            <button type="button" onclick="openProductModal(&#39;serum&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 flex items-center gap-3 hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="w-7 h-7 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-lg tabular-nums shrink-0">1</span>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDoJaXP0J0VFO-IQ5yofA_PUZjAh7WvrKt4VhoNZM5vcSkq-W2r3BIClaZjEVMfn08UnqLBdaaQ5AwOzuMAH7aFXyqN6AAhtaxgCvveoJkr5m7rChP_zGeib693dH6aDaWHq4uXlTa7POy7-atos9CWMEG4ovKy4L9cCu2n5t3qcU45uFYMkHqJmrBPGAVn3LNBhfdCZg9MC3zv2hLfS0agId5SQDBVZHKfdokmDlRANCDhQ7A" alt="SKIN1004 積雪草舒緩精華" class="w-12 h-12 rounded object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="0d5faa8afb709c49===../../images/prod_serum.jpg">
+              <div class="flex-1 min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">積雪草舒緩修護精華</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">SKIN1004 · 敏感肌穩膚首選</p>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums shrink-0">NT$620</span>
+            </button>
+
+            <button type="button" onclick="openProductModal(&#39;cream&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 flex items-center gap-3 hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="w-7 h-7 rounded-sm bg-light-surface-container text-light-on-surface flex items-center justify-center font-label text-label-lg tabular-nums shrink-0">2</span>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKV9S1VpiBuWt-o4vsWP7shSbbgIF3eUccIvEkmoD_oWiV_02gXhfM4JLbEV_1flUaX3I9bq0-AHEsATO7_w8zucaQReenR_E-NV2hqoc-AkZ1BrV0hWe5ypsmVysDYKsrGjjVF_nlCL-sZt2PlIqXP1GFZv4q9VoGmJP1IA1c4IhnEKh0TceuioFLbmSA7g4GGsxgOUgygbIWNHZYn93dh9SRGT66QVZHvP6Jt3wEqJMpkgI" alt="AESTURA B5 屏障修護保濕霜" class="w-12 h-12 rounded object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="942b3795fca62e88===../../images/prod_cream.jpg">
+              <div class="flex-1 min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">B5 屏障修護霜</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">AESTURA · 韓醫美院線熱銷</p>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums shrink-0">NT$780</span>
+            </button>
+          </div>
+
+          <!-- Panel: Makeup -->
+          <div role="tabpanel" id="panel-makeup" aria-labelledby="tab-makeup" class="rank-panel hidden flex flex-col gap-2.5">
+            <button type="button" onclick="openProductModal(&#39;lip&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 flex items-center gap-3 hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="w-7 h-7 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-lg tabular-nums shrink-0">1</span>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCh15lgEjWGzyIhz7BcF8w9gRWV4HdDtjBlSzSBIX5awTkJBYeJi4dOolQIuHfA3eiD8OzXbSs4Q-Dv0EnR1TsE88YxVcq2F3x0w8tU_SQmzbQ16SYJYtRcjtijHR4SJYT9_KkRccA5YPv0yBQIcFMMhZJAvoH_DJJINOcgmrl7dni6hD1CvnKwPvudzkTTK92tpHvhOZG4HgS09bSVVKE71853D1xVfJ9-6eS_-QStJmlp0yi7csMw" alt="ROM&amp;ND 水光果汁唇釉" class="w-12 h-12 rounded object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="bcac353de99411ed===../../images/prod_lip_tint.jpg">
+              <div class="flex-1 min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">水光果汁唇釉 #25</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ROM&amp;ND · 人氣色號無花果</p>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums shrink-0">NT$390</span>
+            </button>
+
+            <button type="button" onclick="openProductModal(&#39;blush&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 flex items-center gap-3 hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="w-7 h-7 rounded-sm bg-light-surface-container text-light-on-surface flex items-center justify-center font-label text-label-lg tabular-nums shrink-0">2</span>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDddEQexT3mMeY_xAGe6YQjFIm4gzyDv-gZBMfJd_pExiHmhZmP0VipVgapnY_rZ_WhAmlHpNBn-vwD3kY0u5RQE6VibTFCi7xtcOuEOI5NMZJOaOMdl8XwHWlRXttyGkVay8VcnybCgc8nD1cA2AHhneLFiFlgMNjY9KYcUTl7j3adGDj1TC1huCH3EfnGEQY3go1hj6H6hLahJZjl5pCaNKJ7T__eYFGpDXHoyXNRVftcSv4" alt="fwee 布丁膏唇頰兩用霜" class="w-12 h-12 rounded object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="133bb52f6184f284===../../images/prod_blush.jpg">
+              <div class="flex-1 min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">布丁膏唇頰兩用霜</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">fwee · 聖水洞必買清單</p>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums shrink-0">NT$480</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Store Location & Map Markers (地點 / 地圖標記) -->
+      <section id="store-map-section" aria-labelledby="map-heading" class="flex flex-col gap-3">
+        <div class="flex items-baseline justify-between">
+          <h2 id="map-heading" data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">附近門市地圖</h2>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary">3 間門市營業中</span>
+        </div>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+          <!-- Interactive Map Canvas with Markers -->
+          <div class="relative aspect-[16/9] w-full bg-light-surface-container-low overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtcXPQpYUxIL37rMdCJ9rpRYPAGr91GlNkViqM5owfwEys1gwYkhpHyX2uRed23-zLwNeTsXsUBMA78qh87pWsiUXW_HoZg1i-nFu9jJxMQ7FRO7i_EoZkaQN922Z0EbtDo4qaUHaXNevu48m4IEz6t6ZBMbxvbb3BQpFuARQuvFyV17sjGzODmGmbhd2oSLoqXRhHLDTtctgEeGHoMLdOaC8fR1ZJCrUu3D_BAQ6UO1Dan1O7" alt="台北東區與信義區門市地圖" class="w-full h-full object-cover" data-stitch-original-src="76f1b360ef012eea===../../images/store_map_bg.jpg">
+
+            <!-- Map Pin 1 (Active) -->
+            <button type="button" onclick="selectStore(&#39;zhongxiao&#39;)" id="pin-zhongxiao" class="store-pin absolute top-8 left-12 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary border border-light-surface-container-lowest transition-transform duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">忠孝旗艦店</span>
+            </button>
+
+            <!-- Map Pin 2 -->
+            <button type="button" onclick="selectStore(&#39;xinyi&#39;)" id="pin-xinyi" class="store-pin absolute bottom-8 right-10 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-transform duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-body-md text-light-tertiary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">信義 A11</span>
+            </button>
+
+            <!-- Map Pin 3 -->
+            <button type="button" onclick="selectStore(&#39;zhongshan&#39;)" id="pin-zhongshan" class="store-pin absolute top-6 right-16 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-transform duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-body-md text-light-tertiary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">中山南西</span>
+            </button>
+          </div>
+
+          <!-- Selected Store Details -->
+          <div class="p-4 flex flex-col gap-3">
+            <header class="flex items-start justify-between gap-2">
+              <div>
+                <span id="store-meta" data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary tabular-nums">距離 350m · 營業至 22:00</span>
+                <h3 id="store-name" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">GLOW HAUS 忠孝旗艦店</h3>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">storefront</span>
+            </header>
+
+            <p id="store-address" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              台北市大安區忠孝東路四段 181 號 · 現場提供全系列試色與韓式膚質檢測。
+            </p>
+
+            <footer class="flex items-center gap-2">
+              <button id="store-nav-btn" onclick="openStoreNavModal()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded bg-light-tertiary text-light-on-tertiary font-label hover:bg-light-tertiary-container transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">導航至門市</span>
+              </button>
+              <button id="store-stock-btn" onclick="openStoreStockDrawer()" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">門市庫存</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (4-Tab App Shell) -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-2">
+      <div class="grid grid-cols-4 gap-1">
+        <button type="button" data-nav="home" onclick="switchBottomNav(&#39;home&#39;)" aria-current="page" class="nav-tab-btn flex flex-col items-center justify-center gap-0.5 py-1 text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">首頁推薦</span>
+        </button>
+        <button type="button" data-nav="ranking" onclick="switchBottomNav(&#39;ranking&#39;)" class="nav-tab-btn flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">leaderboard</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">熱門排行</span>
+        </button>
+        <button type="button" data-nav="map" onclick="switchBottomNav(&#39;map&#39;)" class="nav-tab-btn flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">map</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">門市地圖</span>
+        </button>
+        <button type="button" data-nav="categories" onclick="switchBottomNav(&#39;categories&#39;)" class="nav-tab-btn flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">grid_view</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">分類總覽</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Product Detail Modal (商品介紹詳情) -->
+  <div id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border-t sm:border border-light-outline-variant rounded-t-lg sm:rounded-lg overflow-hidden flex flex-col">
+      <div class="relative aspect-[16/10] w-full bg-light-surface-container-low overflow-hidden">
+        <img id="modal-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBPyyd1QXBNXXwW39geo85YNnsntTP5EKc2rlsR1v18peZkJN3PheLUHeCW0NYeND0dCtYPz9nQGZprBD2PqDPHDhFr_aIqs_2sQqX6jVD6uk7kAMY3ba9_3Pyl-1Gh9uFEJL1-VUNirCBgOcrLU77padUcnS0vWB55Z3Jd-c2BBEw_lrXISC23kzdocmhv-Id0tnRgKQTx-ftVMRaOrtqIhBOnu-GsUaBT92mMDnOEQkws5t3aTg" alt class="w-full h-full object-cover" data-stitch-original-src="27ea0e1346ae4ec4===../../images/hero_cushion.jpg">
+        <button id="modal-close-btn" type="button" aria-label="關閉商品介紹" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-4 flex flex-col gap-3">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <span id="modal-brand" data-design-text-token="label-md" class="font-label text-label-md text-light-primary">AMUSE · 底妝氣墊</span>
+            <h2 id="modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">絲絨水光氣墊粉餅 SPF50+</h2>
+          </div>
+          <span id="modal-price" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums shrink-0">NT$890</span>
+        </div>
+        <p id="modal-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty"></p>
+        <div class="px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant flex items-center gap-2">
+          <span class="material-symbols-outlined text-light-tertiary text-title-md" aria-hidden="true">storefront</span>
+          <span id="modal-stock" data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary">忠孝旗艦店、信義 A11 現貨供應中</span>
+        </div>
+        <div class="flex items-center gap-2 pt-1">
+          <button id="modal-add-bag" type="button" class="flex-1 inline-flex items-center justify-center px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">加入購物袋</span>
+          </button>
+          <button id="modal-toggle-fav" type="button" aria-label="收藏商品" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Favorites Drawer (收藏欄) -->
+  <div id="fav-drawer" role="dialog" aria-modal="true" aria-labelledby="fav-drawer-title" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border-t sm:border border-light-outline-variant rounded-t-lg sm:rounded-lg p-4 flex flex-col gap-4">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-light-primary text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+          <h2 id="fav-drawer-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">我的收藏清單</h2>
+        </div>
+        <button id="fav-close-btn" type="button" aria-label="關閉收藏清單" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="fav-drawer-list" class="flex flex-col gap-2.5"></div>
+    </div>
+  </div>
+
+  <!-- Shopping Bag Drawer (購物袋) -->
+  <div id="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bag-drawer-title" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border-t sm:border border-light-outline-variant rounded-t-lg sm:rounded-lg p-4 flex flex-col gap-4">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">shopping_bag</span>
+          <h2 id="bag-drawer-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">我的購物袋</h2>
+        </div>
+        <button id="bag-close-btn" type="button" aria-label="關閉購物袋" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="bag-drawer-list" class="flex flex-col gap-2.5"></div>
+      <div id="bag-footer" class="border-t border-light-outline-variant pt-3 flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">小計金額</span>
+          <span id="bag-subtotal" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">NT$1,280</span>
+        </div>
+        <a id="bag-checkout-btn" href="../checkout/Checkout.html" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">前往結帳</span>
+        </a>
+        <p id="bag-checkout-msg" class="hidden font-body text-body-sm text-light-tertiary text-center">已為妳保留購物袋商品，可選擇宅配或至忠孝旗艦店快速取貨。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Page In-App Checkout View (for embedded canvas preview) -->
+  <div id="in-app-checkout-modal" role="dialog" aria-modal="true" aria-labelledby="inapp-checkout-title" class="hidden fixed inset-0 z-50 bg-light-surface overflow-y-auto">
+    <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col pb-28">
+      <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-3 flex items-center justify-between gap-3">
+        <button id="inapp-checkout-close" type="button" aria-label="返回購物" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </button>
+        <h2 id="inapp-checkout-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">結帳確認</h2>
+        <div class="w-10 h-10 flex items-center justify-center text-light-tertiary shrink-0" aria-label="安全加密結帳">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">lock</span>
+        </div>
+      </header>
+
+      <main id="inapp-checkout-main" class="flex-1 px-page-margin pt-4 flex flex-col gap-5">
+        <!-- 1. 訂購人資訊 -->
+        <section class="flex flex-col gap-2.5">
+          <div class="flex items-baseline justify-between">
+            <h3 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">訂購人資訊</h3>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">用於取貨通知與發票寄送</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3.5 flex flex-col gap-2.5">
+            <div class="flex flex-col gap-1">
+              <label for="inapp-orderer-name" class="font-label text-label-sm text-light-on-surface">訂購人姓名</label>
+              <input id="inapp-orderer-name" type="text" value="陳語晴" class="rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="flex flex-col gap-1">
+                <label for="inapp-orderer-phone" class="font-label text-label-sm text-light-on-surface">聯絡手機</label>
+                <input id="inapp-orderer-phone" type="tel" value="0912-345-678" class="rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0">
+              </div>
+              <div class="flex flex-col gap-1">
+                <label for="inapp-orderer-email" class="font-label text-label-sm text-light-on-surface">電子信箱</label>
+                <input id="inapp-orderer-email" type="email" value="yuching@glowhaus.tw" class="rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. 取貨與配送方式 -->
+        <section class="flex flex-col gap-2.5">
+          <h3 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">取貨與配送方式</h3>
+          <div class="grid grid-cols-2 gap-1 p-1 rounded bg-light-surface-container-low border border-light-outline-variant">
+            <button type="button" id="inapp-deliv-pickup" onclick="setInAppDelivery(&#39;pickup&#39;)" class="py-2 px-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-primary">門市快速取貨 (免運)</button>
+            <button type="button" id="inapp-deliv-ship" onclick="setInAppDelivery(&#39;shipping&#39;)" class="py-2 px-2.5 rounded-sm font-label text-label-md text-light-on-surface-variant">宅配到府 (NT$60)</button>
+          </div>
+
+          <div id="inapp-panel-pickup" class="flex flex-col gap-2">
+            <label class="rounded-md bg-light-surface-container-lowest border border-light-primary p-3 flex items-start gap-2.5 cursor-pointer">
+              <input type="radio" name="inapp-pickup-store" value="GLOW HAUS 忠孝旗艦店" checked class="mt-1 text-light-primary focus:ring-light-primary">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-title text-title-md text-light-on-surface">GLOW HAUS 忠孝旗艦店</span>
+                  <span class="font-label text-label-sm text-light-tertiary tabular-nums">350m</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">台北市大安區忠孝東路四段 181 號 · 約 2 小時後可取貨</p>
+              </div>
+            </label>
+            <label class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 flex items-start gap-2.5 cursor-pointer">
+              <input type="radio" name="inapp-pickup-store" value="GLOW HAUS 信義 A11 概念店" class="mt-1 text-light-primary focus:ring-light-primary">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-title text-title-md text-light-on-surface">GLOW HAUS 信義 A11 概念店</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">1.2km</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">台北市信義區松壽路 11 號 1F · 今日 18:00 後可取貨</p>
+              </div>
+            </label>
+          </div>
+
+          <div id="inapp-panel-shipping" class="hidden rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3.5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+              <span class="font-title text-title-md text-light-on-surface">收貨人資訊</span>
+              <label class="inline-flex items-center gap-1.5 cursor-pointer">
+                <input id="inapp-same-orderer" type="checkbox" checked onchange="syncInAppReceiver(this.checked)" class="rounded text-light-primary focus:ring-light-primary">
+                <span class="font-label text-label-sm text-light-primary">同訂購人資訊</span>
+              </label>
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="inapp-ship-name" class="font-label text-label-sm text-light-on-surface">收貨人姓名</label>
+              <input id="inapp-ship-name" type="text" value="陳語晴" class="rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="inapp-ship-phone" class="font-label text-label-sm text-light-on-surface">收貨人手機</label>
+              <input id="inapp-ship-phone" type="tel" value="0912-345-678" class="rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="inapp-ship-address" class="font-label text-label-sm text-light-on-surface">收貨地址</label>
+              <input id="inapp-ship-address" type="text" value="台北市信義區松仁路 88 號 7 樓" class="rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. 訂單商品明細 -->
+        <section class="flex flex-col gap-2.5">
+          <h3 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">訂單商品明細</h3>
+          <div id="inapp-checkout-items" class="flex flex-col gap-2"></div>
+        </section>
+
+        <!-- 4. 優惠折扣 -->
+        <section class="flex flex-col gap-2">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">優惠折扣</h3>
+          <div class="flex items-center gap-2">
+            <input id="inapp-promo-input" type="text" placeholder="輸入 SEOUL100 折抵 NT$100" class="flex-1 rounded bg-light-surface-container-lowest border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0">
+            <button type="button" onclick="applyInAppPromo()" class="px-4 py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-md shrink-0">套用</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button type="button" onclick="selectInAppCoupon(&#39;SEOUL100&#39;)" class="px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-primary">SEOUL100 · 現折 NT$100</button>
+            <button type="button" onclick="selectInAppCoupon(&#39;GLOW50&#39;)" class="px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-tertiary">GLOW50 · 新客折 NT$50</button>
+          </div>
+          <p id="inapp-promo-feedback" class="hidden font-body text-body-sm text-light-tertiary"></p>
+        </section>
+
+        <!-- 5. 付款方式 -->
+        <section class="flex flex-col gap-2.5">
+          <h3 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">付款方式</h3>
+          <div class="flex flex-col gap-2">
+            <label class="rounded-md bg-light-surface-container-lowest border border-light-primary p-3 flex flex-col gap-2.5 cursor-pointer">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <input type="radio" name="inapp-payment" value="信用卡 / 金融卡" checked onchange="toggleInAppCard(true)" class="text-light-primary focus:ring-light-primary">
+                  <span class="font-title text-title-md text-light-on-surface">信用卡 / 金融卡</span>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">credit_card</span>
+              </div>
+              <div id="inapp-card-fields" class="grid grid-cols-2 gap-2 pt-1.5 border-t border-light-outline-variant">
+                <input type="text" value="4532 •••• •••• 8841" aria-label="卡號" class="col-span-2 rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-1.5 font-body text-body-sm text-light-on-surface tabular-nums">
+                <input type="text" value="09 / 28" aria-label="有效期限" class="rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-1.5 font-body text-body-sm text-light-on-surface tabular-nums">
+                <input type="text" value="•••" aria-label="安全碼" class="rounded bg-light-surface-container-low border border-light-outline-variant px-3 py-1.5 font-body text-body-sm text-light-on-surface tabular-nums">
+              </div>
+            </label>
+            <label class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 flex items-center justify-between cursor-pointer">
+              <div class="flex items-center gap-2">
+                <input type="radio" name="inapp-payment" value="LINE Pay" onchange="toggleInAppCard(false)" class="text-light-primary focus:ring-light-primary">
+                <span class="font-title text-title-md text-light-on-surface">LINE Pay</span>
+              </div>
+              <span class="font-label text-label-sm text-light-tertiary">點數回饋 3%</span>
+            </label>
+            <label class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 flex items-center justify-between cursor-pointer">
+              <div class="flex items-center gap-2">
+                <input type="radio" name="inapp-payment" value="Apple Pay" onchange="toggleInAppCard(false)" class="text-light-primary focus:ring-light-primary">
+                <span class="font-title text-title-md text-light-on-surface">Apple Pay</span>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant text-title-lg" aria-hidden="true">contactless</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- 6. 金額明細 -->
+        <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-2">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">金額明細</h3>
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface-variant">商品小計</span>
+            <span id="inapp-checkout-subtotal" class="font-body text-body-md text-light-on-surface tabular-nums">NT$0</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface-variant">運費</span>
+            <span id="inapp-checkout-shipping" class="font-body text-body-md text-light-tertiary tabular-nums">免運費</span>
+          </div>
+          <div id="inapp-discount-row" class="hidden flex items-center justify-between">
+            <span class="font-body text-body-md text-light-primary">優惠折抵</span>
+            <span id="inapp-checkout-discount" class="font-body text-body-md text-light-primary tabular-nums">-NT$0</span>
+          </div>
+          <div class="border-t border-light-outline-variant pt-2 flex items-center justify-between">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">應付總額</span>
+            <span id="inapp-checkout-total" data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tabular-nums">NT$0</span>
+          </div>
+        </section>
+      </main>
+
+      <!-- Order Success View -->
+      <main id="inapp-checkout-success" class="hidden flex-1 px-page-margin pt-8 flex flex-col items-center text-center gap-4">
+        <div class="w-16 h-16 rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center text-light-tertiary">
+          <span class="material-symbols-outlined text-display-lg-mobile" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+        </div>
+        <div class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-primary tabular-nums">訂單編號 #GH-20261216</span>
+          <h3 class="font-title text-headline-md text-light-on-surface">感謝訂購，訂單已成立</h3>
+          <p id="inapp-checkout-done" class="font-body text-body-md text-light-on-surface-variant text-pretty"></p>
+        </div>
+        <button id="inapp-success-home-btn" type="button" class="w-full inline-flex items-center justify-center px-4 py-3 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span class="font-label text-label-lg">返回首頁繼續逛逛</span>
+        </button>
+      </main>
+
+      <!-- Sticky Bottom Pay Bar -->
+      <footer id="inapp-checkout-footer" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-3 flex flex-col gap-1.5">
+        <div class="flex items-center justify-center gap-1.5 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-body-md text-light-tertiary" aria-hidden="true">verified_user</span>
+          <span class="font-label text-label-sm">SSL 256-bit 加密安全交易</span>
+        </div>
+        <button id="inapp-checkout-confirm" type="button" class="w-full inline-flex items-center justify-center px-4 py-3 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span id="inapp-checkout-btn-text" data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">確認付款</span>
+        </button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Store Navigation Modal (導航至門市) -->
+  <div id="store-nav-modal" role="dialog" aria-modal="true" aria-labelledby="nav-store-title" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border-t sm:border border-light-outline-variant rounded-t-lg sm:rounded-lg p-4 flex flex-col gap-4">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-light-tertiary text-title-lg" aria-hidden="true">directions</span>
+          <h2 id="nav-store-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">前往門市路線</h2>
+        </div>
+        <button id="store-nav-close-btn" type="button" aria-label="關閉導航視窗" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-3 flex flex-col gap-2">
+        <span id="nav-store-meta" data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary tabular-nums">距離 350m · 步行約 4 分鐘</span>
+        <h3 id="nav-store-name" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">GLOW HAUS 忠孝旗艦店</h3>
+        <p id="nav-store-address" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">台北市大安區忠孝東路四段 181 號</p>
+        <div class="pt-1 border-t border-light-outline-variant flex items-start gap-2">
+          <span class="material-symbols-outlined text-light-primary text-title-md shrink-0" aria-hidden="true">directions_subway</span>
+          <p id="nav-store-route" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">捷運忠孝敦化站 2 號出口直行約 250 公尺即達。</p>
+        </div>
+      </div>
+      <button id="store-nav-start-btn" type="button" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded bg-light-tertiary text-light-on-tertiary font-label hover:bg-light-tertiary-container transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">near_me</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">開始步行動線導航</span>
+      </button>
+      <p id="store-nav-status" class="hidden font-body text-body-sm text-light-tertiary text-center">已啟動導航模式，預計 4 分鐘後抵達門市。</p>
+    </div>
+  </div>
+
+  <!-- Store Stock Drawer (門市庫存) -->
+  <div id="store-stock-drawer" role="dialog" aria-modal="true" aria-labelledby="stock-drawer-title" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border-t sm:border border-light-outline-variant rounded-t-lg sm:rounded-lg p-4 flex flex-col gap-4">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">inventory_2</span>
+          <h2 id="stock-drawer-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">門市即時庫存</h2>
+        </div>
+        <button id="store-stock-close-btn" type="button" aria-label="關閉門市庫存" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="store-stock-list" class="flex flex-col gap-2.5"></div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="27ea0e1346ae4ec4===../../images/hero_cushion.jpg|||bcac353de99411ed===../../images/prod_lip_tint.jpg|||0d5faa8afb709c49===../../images/prod_serum.jpg|||133bb52f6184f284===../../images/prod_blush.jpg|||942b3795fca62e88===../../images/prod_cream.jpg">
+    // Product Catalog Data
+    const productsCatalog = {
+      cushion: {
+        id: 'cushion',
+        brand: 'AMUSE',
+        categoryLabel: '底妝氣墊',
+        cat: 'base',
+        title: '絲絨水光氣墊粉餅 SPF50+',
+        shortDesc: '70% 白樺樹保濕精華，微霧水光肌持妝 12 小時',
+        fullDesc: '添加 70% 白樺樹保濕精華，一拍呈現韓系清透微霧水光肌，持妝 12 小時不暗沉，適合乾肌與混合肌日常上妝。',
+        price: 890,
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBPyyd1QXBNXXwW39geo85YNnsntTP5EKc2rlsR1v18peZkJN3PheLUHeCW0NYeND0dCtYPz9nQGZprBD2PqDPHDhFr_aIqs_2sQqX6jVD6uk7kAMY3ba9_3Pyl-1Gh9uFEJL1-VUNirCBgOcrLU77padUcnS0vWB55Z3Jd-c2BBEw_lrXISC23kzdocmhv-Id0tnRgKQTx-ftVMRaOrtqIhBOnu-GsUaBT92mMDnOEQkws5t3aTg',
+        stock: '忠孝旗艦店、信義 A11 現貨試色中'
+      },
+      lip: {
+        id: 'lip',
+        brand: 'ROM&ND',
+        categoryLabel: '水光唇彩',
+        cat: 'lip',
+        title: '水光果汁唇釉 #25',
+        shortDesc: '清透玻璃光澤不顯唇紋，人氣無花果色調',
+        fullDesc: '高保濕成膜配方，單擦呈現自然透亮玻璃唇感，疊擦更顯飽和顯白，不黏膩且長效潤澤。',
+        price: 390,
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCh15lgEjWGzyIhz7BcF8w9gRWV4HdDtjBlSzSBIX5awTkJBYeJi4dOolQIuHfA3eiD8OzXbSs4Q-Dv0EnR1TsE88YxVcq2F3x0w8tU_SQmzbQ16SYJYtRcjtijHR4SJYT9_KkRccA5YPv0yBQIcFMMhZJAvoH_DJJINOcgmrl7dni6hD1CvnKwPvudzkTTK92tpHvhOZG4HgS09bSVVKE71853D1xVfJ9-6eS_-QStJmlp0yi7csMw',
+        stock: '全門市皆有現貨供應'
+      },
+      serum: {
+        id: 'serum',
+        brand: 'SKIN1004',
+        categoryLabel: '保養修護',
+        cat: 'skincare',
+        title: '積雪草舒緩修護精華',
+        shortDesc: '純淨積雪草舒緩穩膚，敏感肌日常修護首選',
+        fullDesc: '嚴選馬達加斯加高純度積雪草萃取，質地清爽好吸收，能快速舒緩泛紅不適並強化肌膚保水屏障。',
+        price: 620,
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDoJaXP0J0VFO-IQ5yofA_PUZjAh7WvrKt4VhoNZM5vcSkq-W2r3BIClaZjEVMfn08UnqLBdaaQ5AwOzuMAH7aFXyqN6AAhtaxgCvveoJkr5m7rChP_zGeib693dH6aDaWHq4uXlTa7POy7-atos9CWMEG4ovKy4L9cCu2n5t3qcU45uFYMkHqJmrBPGAVn3LNBhfdCZg9MC3zv2hLfS0agId5SQDBVZHKfdokmDlRANCDhQ7A',
+        stock: '忠孝旗艦店、中山南西店熱銷補貨中'
+      },
+      blush: {
+        id: 'blush',
+        brand: 'fwee',
+        categoryLabel: '眼妝頰彩',
+        cat: 'cheek',
+        title: '布丁膏唇頰兩用霜',
+        shortDesc: '軟糯柔焦自然好氣色，聖水洞必買清單',
+        fullDesc: '獨特布丁般彈潤慕斯質地，手指輕拍即可均勻暈染雙頰與唇部，打造柔霧零界線的韓系好氣色。',
+        price: 480,
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDddEQexT3mMeY_xAGe6YQjFIm4gzyDv-gZBMfJd_pExiHmhZmP0VipVgapnY_rZ_WhAmlHpNBn-vwD3kY0u5RQE6VibTFCi7xtcOuEOI5NMZJOaOMdl8XwHWlRXttyGkVay8VcnybCgc8nD1cA2AHhneLFiFlgMNjY9KYcUTl7j3adGDj1TC1huCH3EfnGEQY3go1hj6H6hLahJZjl5pCaNKJ7T__eYFGpDXHoyXNRVftcSv4',
+        stock: '忠孝旗艦店、信義 A11 現貨供應'
+      },
+      cream: {
+        id: 'cream',
+        brand: 'AESTURA',
+        categoryLabel: '保養修護',
+        cat: 'skincare',
+        title: 'B5 屏障修護霜',
+        shortDesc: '神經醯胺長效鎖水，韓醫美院線熱銷',
+        fullDesc: '含高密度神經醯胺與維他命 B5 保濕膠囊，一抹融化於肌膚表層，修護乾燥脫皮並維持整日水潤。',
+        price: 780,
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrAKV9S1VpiBuWt-o4vsWP7shSbbgIF3eUccIvEkmoD_oWiV_02gXhfM4JLbEV_1flUaX3I9bq0-AHEsATO7_w8zucaQReenR_E-NV2hqoc-AkZ1BrV0hWe5ypsmVysDYKsrGjjVF_nlCL-sZt2PlIqXP1GFZv4q9VoGmJP1IA1c4IhnEKh0TceuioFLbmSA7g4GGsxgOUgygbIWNHZYn93dh9SRGT66QVZHvP6Jt3wEqJMpkgI',
+        stock: '全門市皆有現貨供應'
+      }
+    };
+
+    // State: Favorites & Shopping Bag
+    const favorites = new Set(['lip']);
+    const bag = { cushion: 1, lip: 1 };
+    let activeModalProductId = null;
+
+    // Live Search Functionality
+    const searchInput = document.getElementById('search-input-01');
+    const searchClearBtn = document.getElementById('search-clear-btn');
+    const searchResetLink = document.getElementById('search-reset-link');
+    const searchResultsSection = document.getElementById('search-results-section');
+    const searchResultsTitle = document.getElementById('search-results-title');
+    const searchResultsList = document.getElementById('search-results-list');
+
+    function runSearch(query) {
+      const q = query.trim().toLowerCase();
+      if (!q) {
+        searchResultsSection.classList.add('hidden');
+        searchClearBtn.classList.add('hidden');
+        return;
+      }
+      searchClearBtn.classList.remove('hidden');
+      searchResultsSection.classList.remove('hidden');
+
+      const matches = Object.values(productsCatalog).filter((p) => {
+        const haystack = (p.brand + ' ' + p.title + ' ' + p.categoryLabel + ' ' + p.shortDesc + ' ' + p.fullDesc).toLowerCase();
+        return haystack.includes(q);
+      });
+
+      searchResultsTitle.textContent = '搜尋「' + query.trim() + '」(' + matches.length + ')';
+
+      if (matches.length === 0) {
+        searchResultsList.innerHTML =
+          '<div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 text-center flex flex-col gap-1">' +
+          '<p class="font-title text-title-md text-light-on-surface">找不到相符的商品</p>' +
+          '<p class="font-body text-body-sm text-light-on-surface-variant">試試搜尋「氣墊」、「積雪草」、「唇釉」或「修護霜」</p>' +
+          '</div>';
+        return;
+      }
+
+      searchResultsList.innerHTML = matches.map((p) => {
+        return (
+          '<div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 flex items-center gap-3">' +
+          '<img src="' + p.img + '" alt="' + p.title + '" onclick="openProductModal(\'' + p.id + '\')" class="w-14 h-14 rounded object-cover shrink-0 bg-light-surface-container-low cursor-pointer" />' +
+          '<div onclick="openProductModal(\'' + p.id + '\')" class="flex-1 min-w-0 cursor-pointer">' +
+          '<span class="font-label text-label-sm text-light-primary">' + p.brand + ' · ' + p.categoryLabel + '</span>' +
+          '<h3 class="font-title text-title-md text-light-on-surface">' + p.title + '</h3>' +
+          '<p class="font-body text-body-sm text-light-on-surface-variant">' + p.shortDesc + '</p>' +
+          '</div>' +
+          '<div class="flex flex-col items-end gap-1.5 shrink-0">' +
+          '<span class="font-label text-label-md text-light-on-surface tabular-nums">NT$' + p.price + '</span>' +
+          '<button type="button" onclick="addToBag(\'' + p.id + '\')" class="px-2.5 py-1 rounded bg-light-primary text-light-on-primary font-label text-label-sm">加入</button>' +
+          '</div>' +
+          '</div>'
+        );
+      }).join('');
+    }
+
+    searchInput.addEventListener('input', (e) => runSearch(e.target.value));
+    searchClearBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      runSearch('');
+      searchInput.focus();
+    });
+    searchResetLink.addEventListener('click', () => {
+      searchInput.value = '';
+      runSearch('');
+    });
+
+    // Category chip filtering
+    const categoryChips = document.querySelectorAll('.category-chip');
+    const productCards = document.querySelectorAll('.product-card');
+
+    categoryChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const selected = chip.getAttribute('data-category');
+        categoryChips.forEach((c) => {
+          const isCurrent = c === chip;
+          c.setAttribute('aria-pressed', isCurrent ? 'true' : 'false');
+          if (isCurrent) {
+            c.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+            c.classList.add('bg-light-primary', 'text-light-on-primary');
+          } else {
+            c.classList.remove('bg-light-primary', 'text-light-on-primary');
+            c.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+          }
+        });
+
+        productCards.forEach((card) => {
+          const cat = card.getAttribute('data-cat');
+          if (selected === 'all' || cat === selected) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Ranking tabs switcher (using Tailwind .hidden class so it overrides .flex)
+    function switchRankTab(tabKey) {
+      const tabs = document.querySelectorAll('.rank-tab');
+      const panels = document.querySelectorAll('.rank-panel');
+      tabs.forEach((t) => {
+        const active = t.id === 'tab-' + tabKey;
+        t.setAttribute('aria-selected', active ? 'true' : 'false');
+        t.setAttribute('tabindex', active ? '0' : '-1');
+        if (active) {
+          t.classList.add('bg-light-surface-container-lowest', 'text-light-primary', 'border', 'border-light-outline-variant');
+          t.classList.remove('text-light-on-surface-variant');
+        } else {
+          t.classList.remove('bg-light-surface-container-lowest', 'text-light-primary', 'border', 'border-light-outline-variant');
+          t.classList.add('text-light-on-surface-variant');
+        }
+      });
+      panels.forEach((p) => {
+        if (p.id === 'panel-' + tabKey) {
+          p.classList.remove('hidden');
+        } else {
+          p.classList.add('hidden');
+        }
+      });
+    }
+
+    // Store map marker selection
+    let activeStoreKey = 'zhongxiao';
+    const stores = {
+      zhongxiao: {
+        meta: '距離 350m · 營業至 22:00',
+        walkTime: '距離 350m · 步行約 4 分鐘',
+        name: 'GLOW HAUS 忠孝旗艦店',
+        address: '台北市大安區忠孝東路四段 181 號 · 現場提供全系列試色與韓式膚質檢測。',
+        route: '捷運忠孝敦化站 2 號出口直行約 250 公尺即達。',
+        stock: { cushion: '現貨充足', lip: '現貨充足', serum: '僅剩 3 件', blush: '現貨充足', cream: '現貨充足' }
+      },
+      xinyi: {
+        meta: '距離 1.2km · 營業至 21:30',
+        walkTime: '距離 1.2km · 捷運約 8 分鐘',
+        name: 'GLOW HAUS 信義 A11 概念店',
+        address: '台北市信義區松壽路 11 號 1F · 主打人氣彩妝試色吧與快速取貨櫃檯。',
+        route: '捷運市政府站 3 號出口經微風松高步行約 4 分鐘。',
+        stock: { cushion: '現貨充足', lip: '僅剩 2 件', serum: '補貨中', blush: '現貨充足', cream: '現貨充足' }
+      },
+      zhongshan: {
+        meta: '距離 2.4km · 營業至 22:00',
+        walkTime: '距離 2.4km · 捷運約 12 分鐘',
+        name: 'GLOW HAUS 中山南西選品店',
+        address: '台北市中山區南京西路 14 號 · 獨家引進聖水洞小眾香氛與純素保養系列。',
+        route: '捷運中山站 4 號出口右轉步行約 2 分鐘。',
+        stock: { cushion: '僅剩 4 件', lip: '現貨充足', serum: '現貨充足', blush: '僅剩 2 件', cream: '現貨充足' }
+      }
+    };
+
+    function selectStore(key) {
+      const data = stores[key];
+      if (!data) return;
+      activeStoreKey = key;
+      document.getElementById('store-meta').textContent = data.meta;
+      document.getElementById('store-name').textContent = data.name;
+      document.getElementById('store-address').textContent = data.address;
+
+      document.querySelectorAll('.store-pin').forEach((pin) => {
+        const active = pin.id === 'pin-' + key;
+        const icon = pin.querySelector('.material-symbols-outlined');
+        if (active) {
+          pin.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+          pin.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-surface-container-lowest');
+          icon.classList.remove('text-light-tertiary');
+        } else {
+          pin.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-surface-container-lowest');
+          pin.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+          icon.classList.add('text-light-tertiary');
+        }
+      });
+    }
+
+    function openStoreNavModal() {
+      const data = stores[activeStoreKey];
+      if (!data) return;
+      document.getElementById('nav-store-meta').textContent = data.walkTime;
+      document.getElementById('nav-store-name').textContent = data.name;
+      document.getElementById('nav-store-address').textContent = data.address;
+      document.getElementById('nav-store-route').textContent = data.route;
+      document.getElementById('store-nav-status').classList.add('hidden');
+      document.getElementById('store-nav-modal').classList.remove('hidden');
+    }
+
+    function openStoreStockDrawer() {
+      const data = stores[activeStoreKey];
+      if (!data) return;
+      document.getElementById('stock-drawer-title').textContent = data.name + ' · 門市庫存';
+      const list = document.getElementById('store-stock-list');
+      list.innerHTML = Object.values(productsCatalog).map((p) => {
+        const status = data.stock[p.id] || '現貨充足';
+        const isOut = status === '補貨中';
+        const badgeClass = isOut ? 'text-light-error' : 'text-light-tertiary';
+        return (
+          '<div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-2.5 flex items-center gap-3">' +
+          '<img src="' + p.img + '" alt="' + p.title + '" class="w-11 h-11 rounded object-cover shrink-0" />' +
+          '<div class="flex-1 min-w-0">' +
+          '<h3 class="font-title text-title-md text-light-on-surface">' + p.title + '</h3>' +
+          '<span class="font-label text-label-sm ' + badgeClass + '">' + status + '</span>' +
+          '</div>' +
+          '<button type="button" ' + (isOut ? 'disabled' : 'onclick="addToBag(\'' + p.id + '\')"') + ' class="px-2.5 py-1.5 rounded ' + (isOut ? 'bg-light-surface-container-highest text-light-outline cursor-not-allowed' : 'bg-light-primary text-light-on-primary') + ' font-label text-label-sm shrink-0">' + (isOut ? '補貨中' : '保留自取') + '</button>' +
+          '</div>'
+        );
+      }).join('');
+      document.getElementById('store-stock-drawer').classList.remove('hidden');
+    }
+
+    document.getElementById('store-nav-close-btn').addEventListener('click', () => {
+      document.getElementById('store-nav-modal').classList.add('hidden');
+    });
+    document.getElementById('store-nav-start-btn').addEventListener('click', () => {
+      document.getElementById('store-nav-status').classList.remove('hidden');
+    });
+    document.getElementById('store-stock-close-btn').addEventListener('click', () => {
+      document.getElementById('store-stock-drawer').classList.add('hidden');
+    });
+
+    // Favorites Sync & Drawer
+    function syncFavUI() {
+      document.getElementById('fav-count').textContent = String(favorites.size);
+      document.querySelectorAll('.fav-btn').forEach((btn) => {
+        const pid = btn.getAttribute('data-fav-id');
+        const isFav = favorites.has(pid);
+        const icon = btn.querySelector('.material-symbols-outlined');
+        icon.style.fontVariationSettings = isFav ? "'FILL' 1" : "'FILL' 0";
+        btn.classList.toggle('text-light-primary', isFav);
+      });
+      if (activeModalProductId) {
+        const modalFavBtn = document.getElementById('modal-toggle-fav');
+        const isFav = favorites.has(activeModalProductId);
+        modalFavBtn.querySelector('.material-symbols-outlined').style.fontVariationSettings = isFav ? "'FILL' 1" : "'FILL' 0";
+        modalFavBtn.classList.toggle('text-light-primary', isFav);
+      }
+    }
+
+    function toggleFav(btn, productId) {
+      if (favorites.has(productId)) {
+        favorites.delete(productId);
+      } else {
+        favorites.add(productId);
+      }
+      syncFavUI();
+      renderFavDrawer();
+    }
+
+    function renderFavDrawer() {
+      const list = document.getElementById('fav-drawer-list');
+      if (favorites.size === 0) {
+        list.innerHTML = '<p class="font-body text-body-md text-light-on-surface-variant py-6 text-center">目前尚未收藏任何商品，點擊愛心即可加入收藏。</p>';
+        return;
+      }
+      list.innerHTML = Array.from(favorites).map((id) => {
+        const p = productsCatalog[id];
+        if (!p) return '';
+        return (
+          '<div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-2.5 flex items-center gap-3">' +
+          '<img src="' + p.img + '" alt="' + p.title + '" class="w-12 h-12 rounded object-cover shrink-0" />' +
+          '<div class="flex-1 min-w-0">' +
+          '<span class="font-label text-label-sm text-light-primary">' + p.brand + '</span>' +
+          '<h3 class="font-title text-title-md text-light-on-surface">' + p.title + '</h3>' +
+          '<span class="font-label text-label-md text-light-on-surface tabular-nums">NT$' + p.price + '</span>' +
+          '</div>' +
+          '<div class="flex items-center gap-1.5 shrink-0">' +
+          '<button type="button" onclick="addToBag(\'' + p.id + '\')" class="px-2.5 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-sm">加入購物袋</button>' +
+          '<button type="button" onclick="toggleFav(this, \'' + p.id + '\')" aria-label="移除收藏" class="w-8 h-8 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center">' +
+          '<span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span>' +
+          '</button>' +
+          '</div>' +
+          '</div>'
+        );
+      }).join('');
+    }
+
+    // Shopping Bag Sync & Drawer
+    (function initBagFromStorageOrUrl() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const raw = params.get('bag') || localStorage.getItem('glowhaus_bag');
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            Object.keys(bag).forEach((k) => delete bag[k]);
+            Object.entries(parsed).forEach(([k, v]) => {
+              if (productsCatalog[k] && Number(v) > 0) bag[k] = Number(v);
+            });
+          }
+        }
+      } catch (e) {}
+    })();
+
+    function persistBagAndLink() {
+      const json = JSON.stringify(bag);
+      try {
+        localStorage.setItem('glowhaus_bag', json);
+      } catch (e) {}
+      const checkoutLink = document.getElementById('bag-checkout-btn');
+      if (checkoutLink) {
+        checkoutLink.href = '../checkout/Checkout.html?bag=' + encodeURIComponent(json);
+      }
+    }
+
+    function syncBagBadge() {
+      const total = Object.values(bag).reduce((sum, qty) => sum + qty, 0);
+      document.getElementById('bag-count').textContent = String(total);
+      persistBagAndLink();
+    }
+
+    function addToBag(productId) {
+      const id = productId || 'cushion';
+      bag[id] = (bag[id] || 0) + 1;
+      syncBagBadge();
+      renderBagDrawer();
+    }
+
+    function updateBagQty(productId, delta) {
+      const next = (bag[productId] || 0) + delta;
+      if (next <= 0) {
+        delete bag[productId];
+      } else {
+        bag[productId] = next;
+      }
+      syncBagBadge();
+      renderBagDrawer();
+    }
+
+    function renderBagDrawer() {
+      const list = document.getElementById('bag-drawer-list');
+      const entries = Object.entries(bag);
+      const subtotalEl = document.getElementById('bag-subtotal');
+      const checkoutMsg = document.getElementById('bag-checkout-msg');
+      checkoutMsg.classList.add('hidden');
+      persistBagAndLink();
+
+      if (entries.length === 0) {
+        list.innerHTML = '<p class="font-body text-body-md text-light-on-surface-variant py-6 text-center">購物袋目前是空的，去逛逛推薦商品吧。</p>';
+        subtotalEl.textContent = 'NT$0';
+        return;
+      }
+
+      let subtotal = 0;
+      list.innerHTML = entries.map(([id, qty]) => {
+        const p = productsCatalog[id];
+        if (!p) return '';
+        subtotal += p.price * qty;
+        return (
+          '<div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-2.5 flex items-center gap-3">' +
+          '<img src="' + p.img + '" alt="' + p.title + '" class="w-12 h-12 rounded object-cover shrink-0" />' +
+          '<div class="flex-1 min-w-0">' +
+          '<h3 class="font-title text-title-md text-light-on-surface">' + p.title + '</h3>' +
+          '<span class="font-label text-label-md text-light-on-surface-variant tabular-nums">NT$' + p.price + '</span>' +
+          '</div>' +
+          '<div class="flex items-center gap-1.5 shrink-0">' +
+          '<button type="button" onclick="updateBagQty(\'' + id + '\', -1)" aria-label="減少數量" class="w-7 h-7 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md">-</button>' +
+          '<span class="w-5 text-center font-label text-label-md tabular-nums">' + qty + '</span>' +
+          '<button type="button" onclick="updateBagQty(\'' + id + '\', 1)" aria-label="增加數量" class="w-7 h-7 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md">+</button>' +
+          '</div>' +
+          '</div>'
+        );
+      }).join('');
+      subtotalEl.textContent = 'NT$' + subtotal.toLocaleString();
+    }
+
+    // Product Detail Modal
+    function openProductModal(productId) {
+      const p = productsCatalog[productId];
+      if (!p) return;
+      activeModalProductId = productId;
+      document.getElementById('modal-img').src = p.img;
+      document.getElementById('modal-img').alt = p.title;
+      document.getElementById('modal-brand').textContent = p.brand + ' · ' + p.categoryLabel;
+      document.getElementById('modal-title').textContent = p.title;
+      document.getElementById('modal-price').textContent = 'NT$' + p.price;
+      document.getElementById('modal-desc').textContent = p.fullDesc;
+      document.getElementById('modal-stock').textContent = p.stock;
+      syncFavUI();
+      document.getElementById('product-modal').classList.remove('hidden');
+    }
+
+    document.getElementById('modal-close-btn').addEventListener('click', () => {
+      document.getElementById('product-modal').classList.add('hidden');
+    });
+    document.getElementById('modal-add-bag').addEventListener('click', () => {
+      if (activeModalProductId) {
+        addToBag(activeModalProductId);
+        document.getElementById('product-modal').classList.add('hidden');
+        renderBagDrawer();
+        document.getElementById('bag-drawer').classList.remove('hidden');
+      }
+    });
+    document.getElementById('modal-toggle-fav').addEventListener('click', (e) => {
+      if (activeModalProductId) toggleFav(e.currentTarget, activeModalProductId);
+    });
+
+    // Header Drawer Triggers
+    document.getElementById('fav-drawer-btn').addEventListener('click', () => {
+      renderFavDrawer();
+      document.getElementById('fav-drawer').classList.remove('hidden');
+    });
+    document.getElementById('fav-close-btn').addEventListener('click', () => {
+      document.getElementById('fav-drawer').classList.add('hidden');
+    });
+
+    document.getElementById('bag-drawer-btn').addEventListener('click', () => {
+      renderBagDrawer();
+      document.getElementById('bag-drawer').classList.remove('hidden');
+    });
+    document.getElementById('bag-close-btn').addEventListener('click', () => {
+      document.getElementById('bag-drawer').classList.add('hidden');
+    });
+    let inAppDeliveryMode = 'pickup';
+    let inAppSubtotal = 0;
+    let inAppDiscount = 0;
+
+    function isEmbeddedPreview() {
+      try {
+        if (window.self !== window.top) return true;
+      } catch (err) {
+        return true;
+      }
+      return ['about:', 'blob:', 'data:'].includes(window.location.protocol);
+    }
+
+    function syncInAppReceiver(checked) {
+      if (!checked) return;
+      document.getElementById('inapp-ship-name').value = document.getElementById('inapp-orderer-name').value;
+      document.getElementById('inapp-ship-phone').value = document.getElementById('inapp-orderer-phone').value;
+    }
+
+    ['inapp-orderer-name', 'inapp-orderer-phone'].forEach((id) => {
+      document.getElementById(id).addEventListener('input', () => {
+        if (document.getElementById('inapp-same-orderer').checked) {
+          syncInAppReceiver(true);
+        }
+      });
+    });
+
+    function toggleInAppCard(show) {
+      document.getElementById('inapp-card-fields').classList.toggle('hidden', !show);
+    }
+
+    function selectInAppCoupon(code) {
+      document.getElementById('inapp-promo-input').value = code;
+      applyInAppPromo();
+    }
+
+    function applyInAppPromo() {
+      const val = document.getElementById('inapp-promo-input').value.trim().toUpperCase();
+      const fb = document.getElementById('inapp-promo-feedback');
+      fb.classList.remove('hidden');
+      if (val === 'SEOUL100') {
+        inAppDiscount = 100;
+        fb.textContent = '已套用優惠碼 SEOUL100，折抵 NT$100。';
+        fb.className = 'font-body text-body-sm text-light-tertiary';
+      } else if (val === 'GLOW50') {
+        inAppDiscount = 50;
+        fb.textContent = '已套用新客優惠碼 GLOW50，折抵 NT$50。';
+        fb.className = 'font-body text-body-sm text-light-tertiary';
+      } else {
+        inAppDiscount = 0;
+        fb.textContent = '無效的折扣碼，請輸入 SEOUL100 或 GLOW50 試試。';
+        fb.className = 'font-body text-body-sm text-light-error';
+      }
+      updateInAppCheckoutTotals();
+    }
+
+    function updateInAppCheckoutTotals() {
+      const shipping = (inAppSubtotal > 0 && inAppDeliveryMode === 'shipping') ? 60 : 0;
+      const total = Math.max(0, inAppSubtotal + shipping - inAppDiscount);
+      document.getElementById('inapp-checkout-subtotal').textContent = 'NT$' + inAppSubtotal.toLocaleString();
+      const shipEl = document.getElementById('inapp-checkout-shipping');
+      shipEl.textContent = shipping === 0 ? '免運費' : 'NT$' + shipping;
+      shipEl.className = 'font-body text-body-md tabular-nums ' + (shipping === 0 ? 'text-light-tertiary' : 'text-light-on-surface');
+      const discRow = document.getElementById('inapp-discount-row');
+      if (inAppDiscount > 0) {
+        discRow.classList.remove('hidden');
+        document.getElementById('inapp-checkout-discount').textContent = '-NT$' + inAppDiscount;
+      } else {
+        discRow.classList.add('hidden');
+      }
+      document.getElementById('inapp-checkout-total').textContent = 'NT$' + total.toLocaleString();
+      const confirmBtn = document.getElementById('inapp-checkout-confirm');
+      const btnText = document.getElementById('inapp-checkout-btn-text');
+      if (inAppSubtotal <= 0) {
+        confirmBtn.disabled = true;
+        confirmBtn.classList.add('opacity-50', 'cursor-not-allowed');
+        btnText.textContent = '請先加入商品';
+      } else {
+        confirmBtn.disabled = false;
+        confirmBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+        btnText.textContent = '確認付款 NT$' + total.toLocaleString();
+      }
+    }
+
+    function setInAppDelivery(mode) {
+      inAppDeliveryMode = mode;
+      const pickupBtn = document.getElementById('inapp-deliv-pickup');
+      const shipBtn = document.getElementById('inapp-deliv-ship');
+      const pickupPanel = document.getElementById('inapp-panel-pickup');
+      const shipPanel = document.getElementById('inapp-panel-shipping');
+      if (mode === 'pickup') {
+        pickupBtn.className = 'py-2 px-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-primary';
+        shipBtn.className = 'py-2 px-2.5 rounded-sm font-label text-label-md text-light-on-surface-variant';
+        pickupPanel.classList.remove('hidden');
+        shipPanel.classList.add('hidden');
+      } else {
+        shipBtn.className = 'py-2 px-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-primary';
+        pickupBtn.className = 'py-2 px-2.5 rounded-sm font-label text-label-md text-light-on-surface-variant';
+        shipPanel.classList.remove('hidden');
+        pickupPanel.classList.add('hidden');
+      }
+      updateInAppCheckoutTotals();
+    }
+
+    document.getElementById('bag-checkout-btn').addEventListener('click', (e) => {
+      if (isEmbeddedPreview()) {
+        e.preventDefault();
+        const entries = Object.entries(bag);
+        const list = document.getElementById('inapp-checkout-items');
+        inAppSubtotal = 0;
+        inAppDiscount = 0;
+        document.getElementById('inapp-promo-input').value = '';
+        document.getElementById('inapp-promo-feedback').classList.add('hidden');
+        if (entries.length === 0) {
+          list.innerHTML = '<p class="font-body text-body-sm text-light-on-surface-variant py-3 text-center">購物袋目前是空的</p>';
+        } else {
+          list.innerHTML = entries.map(([id, qty]) => {
+            const p = productsCatalog[id];
+            if (!p) return '';
+            inAppSubtotal += p.price * qty;
+            return (
+              '<div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-2.5 flex items-center justify-between gap-2">' +
+              '<div class="flex items-center gap-2.5 min-w-0">' +
+              '<img src="' + p.img + '" alt="' + p.title + '" class="w-11 h-11 rounded object-cover shrink-0" />' +
+              '<div class="min-w-0">' +
+              '<span class="font-label text-label-sm text-light-primary">' + p.brand + '</span>' +
+              '<p class="font-title text-title-md text-light-on-surface truncate">' + p.title + '</p>' +
+              '<p class="font-body text-body-sm text-light-on-surface-variant">數量 ' + qty + ' · 單價 NT$' + p.price + '</p>' +
+              '</div>' +
+              '</div>' +
+              '<span class="font-label text-label-md text-light-on-surface tabular-nums shrink-0">NT$' + (p.price * qty).toLocaleString() + '</span>' +
+              '</div>'
+            );
+          }).join('');
+        }
+        setInAppDelivery('pickup');
+        document.getElementById('inapp-checkout-main').classList.remove('hidden');
+        document.getElementById('inapp-checkout-footer').classList.remove('hidden');
+        document.getElementById('inapp-checkout-success').classList.add('hidden');
+        document.getElementById('bag-drawer').classList.add('hidden');
+        document.getElementById('in-app-checkout-modal').classList.remove('hidden');
+      }
+    });
+    document.getElementById('inapp-checkout-close').addEventListener('click', () => {
+      document.getElementById('in-app-checkout-modal').classList.add('hidden');
+    });
+    document.getElementById('inapp-success-home-btn').addEventListener('click', () => {
+      document.getElementById('in-app-checkout-modal').classList.add('hidden');
+    });
+    document.getElementById('inapp-checkout-confirm').addEventListener('click', () => {
+      if (inAppSubtotal <= 0) return;
+      const ordererName = document.getElementById('inapp-orderer-name').value.trim() || '陳語晴';
+      const ordererPhone = document.getElementById('inapp-orderer-phone').value.trim() || '0912-345-678';
+      const paymentRadio = document.querySelector('input[name="inapp-payment"]:checked');
+      const paymentMethod = paymentRadio ? paymentRadio.value : '信用卡 / 金融卡';
+      const doneEl = document.getElementById('inapp-checkout-done');
+      if (inAppDeliveryMode === 'shipping') {
+        const recvName = document.getElementById('inapp-ship-name').value.trim() || ordererName;
+        const recvAddr = document.getElementById('inapp-ship-address').value.trim();
+        doneEl.textContent = '訂購人 ' + ordererName + '（' + ordererPhone + '）您好，已以 ' + paymentMethod + ' 付款完成！商品將宅配至 ' + recvName + '（' + recvAddr + '）。';
+      } else {
+        const storeRadio = document.querySelector('input[name="inapp-pickup-store"]:checked');
+        const storeName = storeRadio ? storeRadio.value : 'GLOW HAUS 忠孝旗艦店';
+        doneEl.textContent = '訂購人 ' + ordererName + '（' + ordererPhone + '）您好，已以 ' + paymentMethod + ' 付款完成！約 2 小時後可至 ' + storeName + ' 出示訂單編號取貨。';
+      }
+      Object.keys(bag).forEach((k) => delete bag[k]);
+      syncBagBadge();
+      document.getElementById('inapp-checkout-main').classList.add('hidden');
+      document.getElementById('inapp-checkout-footer').classList.add('hidden');
+      document.getElementById('inapp-checkout-success').classList.remove('hidden');
+    });
+
+    // Bottom Navigation View Switcher
+    function switchBottomNav(view) {
+      const sections = {
+        catStrip: document.getElementById('category-strip-section'),
+        spotlight: document.getElementById('spotlight-section'),
+        recommended: document.getElementById('recommended-section'),
+        ranking: document.getElementById('ranking-section'),
+        map: document.getElementById('store-map-section')
+      };
+
+      // Hide search overlay when switching tabs
+      searchResultsSection.classList.add('hidden');
+
+      const visibility = {
+        home: ['catStrip', 'spotlight', 'recommended', 'ranking', 'map'],
+        ranking: ['ranking'],
+        map: ['map'],
+        categories: ['catStrip', 'recommended']
+      };
+      const visibleKeys = visibility[view] || visibility.home;
+
+      Object.entries(sections).forEach(([key, el]) => {
+        if (!el) return;
+        if (visibleKeys.includes(key)) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      });
+
+      document.querySelectorAll('.nav-tab-btn').forEach((btn) => {
+        const isActive = btn.getAttribute('data-nav') === view;
+        const icon = btn.querySelector('.material-symbols-outlined');
+        if (isActive) {
+          btn.setAttribute('aria-current', 'page');
+          btn.classList.add('text-light-primary');
+          btn.classList.remove('text-light-on-surface-variant');
+          icon.style.fontVariationSettings = "'FILL' 1";
+        } else {
+          btn.removeAttribute('aria-current');
+          btn.classList.remove('text-light-primary');
+          btn.classList.add('text-light-on-surface-variant');
+          icon.style.fontVariationSettings = "'FILL' 0";
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Initialize UI counts
+    syncFavUI();
+    syncBagBadge();
+  </script>
+
+
+</body></html>
