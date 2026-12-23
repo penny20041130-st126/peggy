@@ -137,9 +137,32 @@
 }
 
 @layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
   body {
     font-family: "DM Sans", "Noto Sans TC", sans-serif;
+    background-color: var(--color-light-surface);
   }
+
+  button,
+  a {
+    touch-action: manipulation;
+  }
+}
+
+.safe-top {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+.safe-bottom {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.safe-page-bottom {
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
 }
 
 .material-symbols-outlined {

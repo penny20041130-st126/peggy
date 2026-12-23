@@ -1,0 +1,33 @@
+{
+  "name": "GLOW HAUS — 韓國美妝選品與門市探索",
+  "short_name": "GLOW HAUS",
+  "description": "GLOW HAUS 精選韓國美妝護膚、編輯推薦、熱門排行榜、台北門市即時庫存查詢與快速結帳體驗。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFF8F6",
+  "theme_color": "#983224",
+  "lang": "zh-Hant",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

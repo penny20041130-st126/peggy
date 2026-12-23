@@ -17,6 +17,15 @@ peggy/
 │   └── workflows/
 │       └── deploy.yml      # GitHub Pages 自動建置與部署流程
 ├── design/                 # 設計參考檔與提示詞
+├── public/
+│   ├── icons/
+│   │   ├── apple-touch-icon.png  # iOS 主畫面圖示 (180x180)
+│   │   ├── icon-192.png          # PWA 圖示 (192x192)
+│   │   └── icon-512.png          # PWA / 社群分享圖示 (512x512)
+│   ├── images/                   # 本機化商品與門市地圖圖片
+│   ├── favicon.svg               # 瀏覽器分頁向量圖示
+│   ├── manifest.webmanifest      # PWA 資訊清單
+│   └── sw.js                     # Service Worker（支援離線瀏覽與快取）
 ├── src/
 │   ├── components/
 │   │   ├── HomeDiscovery.tsx   # 首頁探索、搜尋、排行榜、門市地圖
@@ -152,3 +161,8 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
   - 通過 `npm run typecheck`（`tsc --noEmit` 無錯誤）。
   - 通過 `npm run build`（產出 `dist/index.html`、`dist/assets/*.css`、`dist/assets/*.js`，皆使用 `./assets/...` 相對路徑且無警告）。
   - 驗證 `npm run dev` 可正常啟動並於 `http://127.0.0.1:3000/` 回傳 `GLOW HAUS` 頁面。
+- **Favicon、PWA 與圖片／版面優化**
+  - 新增 `public/favicon.svg`、`public/icons/`（`180x180`、`192x192`、`512x512` `GH` 品牌圖示）、`public/manifest.webmanifest` 與 `public/sw.js`（僅在 production build 註冊），支援手機「加入主畫面」以獨立 App 模式開啟。
+  - 補齊 `index.html` 的 `viewport-fit=cover`、`theme-color`、`apple-touch-icon`、`og:image` 與 `twitter:image` 社群分享縮圖。
+  - 偵測到原外部 `lh3.googleusercontent.com` 商品與地圖圖片皆回傳 `403 Forbidden`，已改為重新生成並壓縮最佳化（50–116 KB）後存至 `public/images/`，全數改用 `./images/...` 本機相對路徑。
+  - 優化 `SafeImage.tsx`（新增 `loading` / `decoding` 與 `src` 變更重置錯誤狀態）、首頁 Hero 圖設為 `loading="eager"`、頂部與底部固定列加入 iOS Safe Area（`env(safe-area-inset-*)`）、防止窄螢幕橫向溢位（`overflow-x: clip`）、微調小螢幕頂部門市標籤與地圖標記間距。

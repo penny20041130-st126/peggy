@@ -151,9 +151,9 @@ export function CheckoutView({
   };
 
   return (
-    <div className="min-h-screen w-full max-w-md mx-auto bg-light-surface sm:border-x sm:border-light-outline-variant flex flex-col pb-28">
+    <div className="min-h-screen w-full max-w-md mx-auto bg-light-surface sm:border-x sm:border-light-outline-variant flex flex-col safe-page-bottom">
       {/* Contextual Header */}
-      <header className="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-3 flex items-center justify-between gap-3">
+      <header className="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin safe-top pb-3 flex items-center justify-between gap-3">
         <button
           type="button"
           onClick={onBackHome}
@@ -852,7 +852,7 @@ export function CheckoutView({
 
       {/* Sticky Bottom Pay Bar */}
       {!completedOrder && (
-        <footer className="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-3 flex flex-col gap-2">
+        <footer className="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin pt-3 safe-bottom flex flex-col gap-2">
           <div className="flex items-center justify-center gap-1.5 text-light-on-surface-variant">
             <span
               className="material-symbols-outlined text-body-md text-light-tertiary"

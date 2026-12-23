@@ -38,8 +38,7 @@ export interface StoreInfo {
   stock: Record<ProductId, string>;
 }
 
-export const STORE_MAP_BG_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrDtcXPQpYUxIL37rMdCJ9rpRYPAGr91GlNkViqM5owfwEys1gwYkhpHyX2uRed23-zLwNeTsXsUBMA78qh87pWsiUXW_HoZg1i-nFu9jJxMQ7FRO7i_EoZkaQN922Z0EbtDo4qaUHaXNevu48m4IEz6t6ZBMbxvbb3BQpFuARQuvFyV17sjGzODmGmbhd2oSLoqXRhHLDTtctgEeGHoMLdOaC8fR1ZJCrUu3D_BAQ6UO1Dan1O7';
+export const STORE_MAP_BG_URL = './images/store-map.jpg';
 
 export const PRODUCTS_CATALOG: Record<ProductId, Product> = {
   cushion: {
@@ -54,7 +53,7 @@ export const PRODUCTS_CATALOG: Record<ProductId, Product> = {
     fullDesc:
       '添加 70% 白樺樹保濕精華，一拍呈現韓系清透微霧水光肌，持妝 12 小時不暗沉，適合乾肌與混合肌日常上妝。',
     price: 890,
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrBPyyd1QXBNXXwW39geo85YNnsntTP5EKc2rlsR1v18peZkJN3PheLUHeCW0NYeND0dCtYPz9nQGZprBD2PqDPHDhFr_aIqs_2sQqX6jVD6uk7kAMY3ba9_3Pyl-1Gh9uFEJL1-VUNirCBgOcrLU77padUcnS0vWB55Z3Jd-c2BBEw_lrXISC23kzdocmhv-Id0tnRgKQTx-ftVMRaOrtqIhBOnu-GsUaBT92mMDnOEQkws5t3aTg',
+    img: './images/cushion.jpg',
     stock: '忠孝旗艦店、信義 A11 現貨試色中',
   },
   lip: {
@@ -69,7 +68,7 @@ export const PRODUCTS_CATALOG: Record<ProductId, Product> = {
     fullDesc:
       '高保濕成膜配方，單擦呈現自然透亮玻璃唇感，疊擦更顯飽和顯白，不黏膩且長效潤澤。',
     price: 390,
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrCh15lgEjWGzyIhz7BcF8w9gRWV4HdDtjBlSzSBIX5awTkJBYeJi4dOolQIuHfA3eiD8OzXbSs4Q-Dv0EnR1TsE88YxVcq2F3x0w8tU_SQmzbQ16SYJYtRcjtijHR4SJYT9_KkRccA5YPv0yBQIcFMMhZJAvoH_DJJINOcgmrl7dni6hD1CvnKwPvudzkTTK92tpHvhOZG4HgS09bSVVKE71853D1xVfJ9-6eS_-QStJmlp0yi7csMw',
+    img: './images/lip.jpg',
     stock: '全門市皆有現貨供應',
   },
   serum: {
@@ -84,7 +83,7 @@ export const PRODUCTS_CATALOG: Record<ProductId, Product> = {
     fullDesc:
       '嚴選馬達加斯加高純度積雪草萃取，質地清爽好吸收，能快速舒緩泛紅不適並強化肌膚保水屏障。',
     price: 620,
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrDoJaXP0J0VFO-IQ5yofA_PUZjAh7WvrKt4VhoNZM5vcSkq-W2r3BIClaZjEVMfn08UnqLBdaaQ5AwOzuMAH7aFXyqN6AAhtaxgCvveoJkr5m7rChP_zGeib693dH6aDaWHq4uXlTa7POy7-atos9CWMEG4ovKy4L9cCu2n5t3qcU45uFYMkHqJmrBPGAVn3LNBhfdCZg9MC3zv2hLfS0agId5SQDBVZHKfdokmDlRANCDhQ7A',
+    img: './images/serum.jpg',
     stock: '忠孝旗艦店、中山南西店熱銷補貨中',
   },
   blush: {
@@ -99,7 +98,7 @@ export const PRODUCTS_CATALOG: Record<ProductId, Product> = {
     fullDesc:
       '獨特布丁般彈潤慕斯質地，手指輕拍即可均勻暈染雙頰與唇部，打造柔霧零界線的韓系好氣色。',
     price: 480,
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrDddEQexT3mMeY_xAGe6YQjFIm4gzyDv-gZBMfJd_pExiHmhZmP0VipVgapnY_rZ_WhAmlHpNBn-vwD3kY0u5RQE6VibTFCi7xtcOuEOI5NMZJOaOMdl8XwHWlRXttyGkVay8VcnybCgc8nD1cA2AHhneLFiFlgMNjY9KYcUTl7j3adGDj1TC1huCH3EfnGEQY3go1hj6H6hLahJZjl5pCaNKJ7T__eYFGpDXHoyXNRVftcSv4',
+    img: './images/blush.jpg',
     stock: '忠孝旗艦店、信義 A11 現貨供應',
   },
   cream: {
@@ -114,7 +113,7 @@ export const PRODUCTS_CATALOG: Record<ProductId, Product> = {
     fullDesc:
       '含高密度神經醯胺與維他命 B5 保濕膠囊，一抹融化於肌膚表層，修護乾燥脫皮並維持整日水潤。',
     price: 780,
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrAKV9S1VpiBuWt-o4vsWP7shSbbgIF3eUccIvEkmoD_oWiV_02gXhfM4JLbEV_1flUaX3I9bq0-AHEsATO7_w8zucaQReenR_E-NV2hqoc-AkZ1BrV0hWe5ypsmVysDYKsrGjjVF_nlCL-sZt2PlIqXP1GFZv4q9VoGmJP1IA1c4IhnEKh0TceuioFLbmSA7g4GGsxgOUgygbIWNHZYn93dh9SRGT66QVZHvP6Jt3wEqJMpkgI',
+    img: './images/cream.jpg',
     stock: '全門市皆有現貨供應',
   },
 };
@@ -190,7 +189,7 @@ export const STORES: Record<StoreKey, StoreInfo> = {
     name: 'GLOW HAUS 忠孝旗艦店',
     address: '台北市大安區忠孝東路四段 181 號 · 現場提供全系列試色與韓式膚質檢測。',
     route: '捷運忠孝敦化站 2 號出口直行約 250 公尺即達。',
-    pinPositionClass: 'top-8 left-12',
+    pinPositionClass: 'top-10 left-3',
     stock: {
       cushion: '現貨充足',
       lip: '現貨充足',
@@ -208,7 +207,7 @@ export const STORES: Record<StoreKey, StoreInfo> = {
     name: 'GLOW HAUS 信義 A11 概念店',
     address: '台北市信義區松壽路 11 號 1F · 主打人氣彩妝試色吧與快速取貨櫃檯。',
     route: '捷運市政府站 3 號出口經微風松高步行約 4 分鐘。',
-    pinPositionClass: 'bottom-8 right-10',
+    pinPositionClass: 'bottom-4 right-4',
     stock: {
       cushion: '現貨充足',
       lip: '僅剩 2 件',
@@ -226,7 +225,7 @@ export const STORES: Record<StoreKey, StoreInfo> = {
     name: 'GLOW HAUS 中山南西選品店',
     address: '台北市中山區南京西路 14 號 · 獨家引進聖水洞小眾香氛與純素保養系列。',
     route: '捷運中山站 4 號出口右轉步行約 2 分鐘。',
-    pinPositionClass: 'top-6 right-16',
+    pinPositionClass: 'top-4 right-3',
     stock: {
       cushion: '僅剩 4 件',
       lip: '現貨充足',

@@ -147,9 +147,9 @@ export function HomeDiscovery({
   const modalProduct = modalProductId ? PRODUCTS_CATALOG[modalProductId] : null;
 
   return (
-    <div className="min-h-screen w-full max-w-md mx-auto bg-light-surface sm:border-x sm:border-light-outline-variant flex flex-col pb-24">
+    <div className="min-h-screen w-full max-w-md mx-auto bg-light-surface sm:border-x sm:border-light-outline-variant flex flex-col safe-page-bottom">
       {/* Sticky Top App Bar */}
-      <header className="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin pt-3 pb-3 flex flex-col gap-3">
+      <header className="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin safe-top pb-3 flex flex-col gap-3">
         <div className="flex items-center justify-between gap-2">
           <button
             type="button"
@@ -172,7 +172,7 @@ export function HomeDiscovery({
                 location_on
               </span>
               <span className="font-label text-label-md tabular-nums whitespace-nowrap">
-                忠孝店 350m
+                忠孝店<span className="hidden min-[390px]:inline"> 350m</span>
               </span>
             </button>
 
@@ -386,6 +386,7 @@ export function HomeDiscovery({
                   src={spotlightProduct.img}
                   alt={spotlightProduct.title}
                   fallbackLabel={spotlightProduct.brand}
+                  loading="eager"
                   className="w-full h-full object-cover"
                 />
                 <span className="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-surface-container-lowest text-light-tertiary border border-light-outline-variant font-label text-label-md">
@@ -735,7 +736,7 @@ export function HomeDiscovery({
       {/* Bottom Navigation Bar (4-Tab App Shell) */}
       <nav
         aria-label="主要導覽"
-        className="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-2"
+        className="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-2 pt-2 safe-bottom"
       >
         <div className="grid grid-cols-4 gap-1">
           {(
